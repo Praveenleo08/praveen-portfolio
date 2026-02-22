@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praveen's Portfolio</title>
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🎮</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollIndicator"></div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-btn fade-in-onload delay-1" id="mobile-toggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Sticky Navigation -->
+    <div class="nav-wrapper fade-in-onload delay-1" id="nav-wrapper">
+        <nav class="pill-nav">
+            <button class="close-menu-btn" id="close-menu" aria-label="Close Navigation">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero-section" id="home">
+
+        <div class="hello-badge fade-in-onload delay-2">
+            <div class="badge-text">Hello!</div>
+            <!-- The right side small sparkle attached by user -->
+            <svg class="sparkle right" width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--c-orange)"
+                stroke-width="8" stroke-linecap="round">
+                <path d="M 10 40 Q 30 15 70 10" />
+                <path d="M 25 75 Q 50 45 75 25" />
+                <path d="M 45 95 Q 65 70 85 45" />
+            </svg>
+        </div>
+
+        <h1 class="hero-title fade-in-onload delay-3">
+            I'm <span class="text-orange">Praveen Leo</span>,<br>
+            Unity Game Developer
+        </h1>
+
+        <p class="hero-subtitle fade-in-onload delay-4">
+            Building immersive games, AI systems, and modern web experiences.
+        </p>
+
+        <div class="hero-info-grid fade-in-onload delay-5">
+            <div class="quote-box">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>Games aren’t built with assets.<br>They’re built with logic, emotion, and<br>precision.</p>
+            </div>
+
+            <div class="skill-rotator-box">
+                <div class="skill-rotator">
+                    <span class="rotator-item active">Unity Developer</span>
+                    <span class="rotator-item">Gameplay Systems Builder</span>
+                    <span class="rotator-item">AI Explorer</span>
+                    <span class="rotator-item">UI Enthusiast</span>
+                    <span class="rotator-item">Web Developer</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- The orange semi-circle shape -->
+        <div class="hero-shape fade-in-onload delay-6">
+            <div class="orange-circle"></div>
+
+            <div class="cta-pill">
+                <a href="#projects" class="btn btn-primary ripple">View Projects <i
+                        class="fa-solid fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-secondary ripple">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container fade-up">
+            <div class="glass-card about-card text-center">
+                <h2 class="section-title">About <span class="text-orange">Me</span></h2>
+                <p class="about-text">
+                    I am a passionate <span class="highlight text-orange">Unity Game Developer</span> focused on
+                    creating engaging gameplay experiences and interactive systems. I also build AI-powered applications
+                    and modern responsive web solutions. My goal is to grow as a professional game developer and build
+                    impactful digital products.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <!-- Abstract gradient background shapes to mimic the fluid design -->
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+        <div class="bg-blob blob-3"></div>
+
+        <div class="container skills-header fade-up">
+            <h2 class="section-title">My <span class="text-orange">Skills</span></h2>
+            <p class="skills-desc">
+                Specialized in building robust games, dynamic web applications, and intelligent AI integrations.
+            </p>
+        </div>
+
+        <div class="container cards-wrapper">
+
+            <!-- Card 1 -->
+            <a href="#projects" class="skill-card tilt-card fade-up delay-1" data-tab="game-dev">
+                <i class="fa-brands fa-unity bg-icon"></i>
+                <div class="card-content-stack">
+                    <div class="card-header-group">
+                        <h3>Game Development</h3>
+                        <p class="mini-achieve">🎮 2 Playable Unity Games Built</p>
+                    </div>
+
+                    <div class="tech-stack-tags">
+                        <span>Unity</span>
+                        <span>C#</span>
+                        <span>Gameplay Systems</span>
+                        <span>UI Design</span>
+                        <span>Input systems</span>
+                        <span>Animations</span>
+                        <span>Player mechanics</span>
+                    </div>
+
+                    <p class="card-desc">Building interactive gameplay systems with optimized logic and polished UI.</p>
+                </div>
+                <div class="arrow-btn"><i class="fa-solid fa-arrow-up-right"></i></div>
+            </a>
+
+            <!-- Card 2 -->
+            <a href="#projects" class="skill-card tilt-card fade-up delay-2" data-tab="web-design">
+                <i class="fa-brands fa-html5 bg-icon"></i>
+                <div class="card-content-stack">
+                    <div class="card-header-group">
+                        <h3>Web Design</h3>
+                        <p class="mini-achieve">🌐 3 Responsive Web Projects</p>
+                    </div>
+
+                    <div class="tech-stack-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Glassmorphism</span>
+                        <span>Responsive UI</span>
+                        <span>API integration</span>
+                    </div>
+
+                    <p class="card-desc">Creating modern, responsive interfaces with smooth animations and clean
+                        structure.</p>
+                </div>
+                <div class="arrow-btn"><i class="fa-solid fa-arrow-up-right"></i></div>
+            </a>
+
+            <!-- Card 3 -->
+            <a href="#projects" class="skill-card tilt-card fade-up delay-3" data-tab="ai-dev">
+                <i class="fa-solid fa-robot bg-icon"></i>
+                <div class="card-content-stack">
+                    <div class="card-header-group">
+                        <h3>AI Development</h3>
+                        <p class="mini-achieve">🤖 AI Chatbot with Structured Output System</p>
+                    </div>
+
+                    <div class="tech-stack-tags">
+                        <span>Gemini API integration</span>
+                        <span>Prompt structuring</span>
+                        <span>Structured Output</span>
+                        <span>Error handling</span>
+                        <span>React Integration</span>
+                        <span>Modular AI requests</span>
+                    </div>
+
+                    <p class="card-desc">Developing AI-powered applications focused on intelligent interaction and
+                        structured responses.</p>
+                </div>
+                <div class="arrow-btn"><i class="fa-solid fa-arrow-up-right"></i></div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container text-center mb-5 fade-up">
+            <h2 class="chunky-heading">My <span class="text-orange">Projects</span></h2>
+        </div>
+
+        <div class="container projects-layout fade-up delay-1">
+            <!-- Left Side menu -->
+            <div class="projects-sidebar">
+                <ul class="project-tabs">
+                    <li class="tab-link active ripple" data-target="game-dev">Game Development</li>
+                    <li class="tab-link ripple" data-target="web-design">Web Design</li>
+                    <li class="tab-link ripple" data-target="ai-dev">AI Projects</li>
+                </ul>
+            </div>
+
+            <!-- Right side dynamic content -->
+            <div class="projects-content">
+
+                <!-- Game Dev Projects -->
+                <div class="tab-content active" id="game-dev">
+                    <!-- KitchenChaos Card -->
+                    <div class="project-glass-card hover-glow slide-in-right delay-1">
+                        <div class="project-split-layout">
+                            <div class="project-thumbnail">
+                                <img src="Assests/kitchen.png" alt="KitchenChaos" class="project-img">
+                            </div>
+                            <div class="project-details">
+                                <h3><i class="fa-brands fa-unity title-icon"></i> KitchenChaos</h3>
+                                <div class="project-meta">
+                                    <span>🕒 Completed: 2026</span>
+                                    <span>⚙ Role: Unity Programmer (System Logic)</span>
+                                </div>
+                                <p class="project-brief">A Unity-based cooking simulation game with interactive
+                                    mechanics and clean UI.</p>
+
+                                <div class="what-i-built">
+                                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> What I Built:</h4>
+                                    <ul>
+                                        <li>Designed modular gameplay system</li>
+                                        <li>Implemented order & timer management logic</li>
+                                        <li>Built responsive UI feedback system</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-actions">
+                                    <a href="#" onclick="showToast(event)" class="btn btn-primary compact"><i
+                                            class="fa-solid fa-link"></i> Live
+                                        Demo</a>
+                                    <a href="#" onclick="showToast(event)" class="btn btn-secondary compact outline"><i
+                                            class="fa-brands fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Haniel Typing Game Card -->
+                    <div class="project-glass-card hover-glow slide-in-right delay-2">
+                        <div class="project-split-layout">
+                            <div class="project-thumbnail">
+                                <img src="Assests/words wonderland.png" alt="Words Wonderland" class="project-img">
+                            </div>
+                            <div class="project-details">
+                                <h3><i class="fa-brands fa-unity title-icon"></i> Words Wonderland</h3>
+                                <div class="project-meta">
+                                    <span>🕒 Completed: 2026</span>
+                                    <span>⚙ Role: Unity Gameplay & UI Programmer</span>
+                                </div>
+                                <p class="project-brief">A fast-paced reflex typing game focused on speed and accuracy.
+                                </p>
+
+                                <div class="what-i-built">
+                                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> What I Built:</h4>
+                                    <ul>
+                                        <li>Developed real-time input validation system</li>
+                                        <li>Implemented dynamic word spawning logic</li>
+                                        <li>Designed performance tracking system</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-actions">
+                                    <a href="#" onclick="showToast(event)" class="btn btn-primary compact"><i
+                                            class="fa-solid fa-link"></i> Live
+                                        Demo</a>
+                                    <a href="#" onclick="showToast(event)" class="btn btn-secondary compact outline"><i
+                                            class="fa-brands fa-github"></i> GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Design Projects -->
+                <div class="tab-content" id="web-design">
+                    <!-- Weather API -->
+                    <div class="project-glass-card hover-glow slide-in-right delay-1">
+                        <div class="project-split-layout">
+                            <div class="project-thumbnail">
+                                <img src="Assests/litesky.png" alt="Litesky" class="project-img">
+                            </div>
+                            <div class="project-details">
+                                <h3><i class="fa-solid fa-globe title-icon"></i> Litesky</h3>
+                                <div class="project-meta">
+                                    <span>🕒 Completed: 2024</span>
+                                    <span>⚙ Role: Full-Stack (Frontend + API Integration)</span>
+                                </div>
+                                <p class="project-brief">LIGHT WEIGHT Real-time weather tracking with location services.
+                                </p>
+
+                                <div class="what-i-built">
+                                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> What I Built:</h4>
+                                    <ul>
+                                        <li>API fetch & dynamic rendering</li>
+                                        <li>Responsive layout</li>
+                                        <li>Modern UI animations</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-actions">
+                                    <a href="https://litesky.vercel.app" target="_blank"
+                                        class="btn btn-primary compact"><i class="fa-solid fa-link"></i> Live
+                                        Demo</a>
+                                    <a href="https://github.com/Praveenleo08/weather-project" target="_blank"
+                                        class="btn btn-secondary compact outline"><i class="fa-brands fa-github"></i>
+                                        GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ibaco Redesign -->
+                    <div class="project-glass-card hover-glow slide-in-right delay-2">
+                        <div class="project-split-layout">
+                            <div class="project-thumbnail">
+                                <img src="Assests/ibaco.png" alt="Ibaco Website Redesign" class="project-img">
+                            </div>
+                            <div class="project-details">
+                                <h3><i class="fa-solid fa-globe title-icon"></i> Ibaco Redesign</h3>
+                                <div class="project-meta">
+                                    <span>🕒 Completed: 2026</span>
+                                    <span>🎨 Role: UI Designer + Frontend Developer</span>
+                                </div>
+                                <p class="project-brief">A modern, glassmorphic UI overhaul for an ice cream brand.</p>
+
+                                <div class="what-i-built">
+                                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> What I Built:</h4>
+                                    <ul>
+                                        <li>Glassmorphism design system</li>
+                                        <li>Responsive UI structure</li>
+                                        <li>Smooth micro-interactions</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-actions">
+                                    <a href="https://ibaco.vercel.app" target="_blank"
+                                        class="btn btn-primary compact"><i class="fa-solid fa-link"></i> Live
+                                        Demo</a>
+                                    <a href="https://github.com/Praveenleo08/Glassmorphism-project" target="_blank"
+                                        class="btn btn-secondary compact outline"><i class="fa-brands fa-github"></i>
+                                        GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Projects -->
+                <div class="tab-content" id="ai-dev">
+                    <!-- Aithinkr -->
+                    <div class="project-glass-card hover-glow slide-in-right delay-1">
+                        <div class="project-split-layout">
+                            <div class="project-thumbnail">
+                                <img src="Assests/aithink.png" alt="AI Project - Aithinkr" class="project-img">
+                            </div>
+                            <div class="project-details">
+                                <h3><i class="fa-solid fa-robot title-icon"></i> AI Project – Aithinkr</h3>
+                                <div class="project-meta">
+                                    <span>🕒 Completed: 2025</span>
+                                    <span>⚙ Role: AI Integration Developer</span>
+                                </div>
+                                <p class="project-brief">An Al-powered study assistant. Ask
+                                    questions, receive intelligent responses, and
+                                    manage conversational history across
+                                    sessions.</p>
+
+                                <div class="what-i-built">
+                                    <h4><i class="fa-solid fa-screwdriver-wrench"></i> What I Built:</h4>
+                                    <ul>
+                                        <li>Structured response formatting logic</li>
+                                        <li>Context-based prompt handling</li>
+                                        <li>API integration with frontend</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-actions">
+                                    <a href="https://aithinkr-10ce0.web.app/" target="_blank"
+                                        class="btn btn-primary compact"><i class="fa-solid fa-link"></i> Live
+                                        Demo</a>
+                                    <a href="https://github.com/JayaHaris2007/aithinkr13" target="_blank"
+                                        class="btn btn-secondary compact outline"><i class="fa-brands fa-github"></i>
+                                        GitHub</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Experience Timeline Section -->
+    <section class="experience-section" id="experience">
+        <div class="container text-center fade-up">
+            <h2 class="chunky-heading">My <span class="text-orange">Project Experince</span></h2>
+        </div>
+
+        <div class="timeline-container mt-5">
+            <div class="timeline-line">
+                <div class="timeline-line-fill" id="timeline-fill"></div>
+            </div>
+
+            <!-- Timeline Item 1 (Left) -->
+            <div class="timeline-item left-timeline slide-from-left">
+                <div class="timeline-content">
+                    <span class="timeline-badge badge-web">Web</span>
+                    <span class="timeline-year">2024</span>
+                    <h3 class="timeline-title">Weather API</h3>
+                    <p class="timeline-impact">Implemented real-time API integration with dynamic UI rendering.</p>
+                    <div class="timeline-skills">Skills Used: <span>HTML • CSS • JS • REST API • JSON</span></div>
+                </div>
+                <div class="timeline-dot glow-dot"></div>
+            </div>
+
+            <!-- Timeline Item 2 (Right) -->
+            <div class="timeline-item right-timeline slide-from-right">
+                <div class="timeline-dot dark-glow-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-badge badge-ai">AI</span>
+                    <span class="timeline-year">2025</span>
+                    <h3 class="timeline-title">AITHINKR</h3>
+                    <p class="timeline-impact">Built a structured-response AI system with prompt handling and frontend
+                        integration.</p>
+                    <div class="timeline-skills">Skills Used: <span>AI Prompting • UI Design • API Integration</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline Item 3 (Left) -->
+            <div class="timeline-item left-timeline slide-from-left">
+                <div class="timeline-content">
+                    <span class="timeline-badge badge-ui">UI/UX</span>
+                    <span class="timeline-year">2026</span>
+                    <h3 class="timeline-title">IBACO Redesign</h3>
+                    <p class="timeline-impact">Designed modern UI system using layered glass effects.</p>
+                    <div class="timeline-skills">Skills Used: <span>CSS Filters • Positioning • Opacity •
+                            Animations</span></div>
+                </div>
+                <div class="timeline-dot glow-dot"></div>
+            </div>
+
+            <!-- Timeline Item 4 (Right) -->
+            <div class="timeline-item right-timeline slide-from-right">
+                <div class="timeline-dot dark-glow-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-badge badge-game">Game Dev</span>
+                    <span class="timeline-year">2026</span>
+                    <h3 class="timeline-title">KitchenChaos</h3>
+                    <p class="timeline-impact">Developed modular gameplay system using Unity 6000.2 LTS.</p>
+                    <div class="timeline-skills">Skills Used: <span>Unity • C# • Game Logic • UI</span></div>
+                </div>
+            </div>
+
+            <!-- Timeline Item 5 (Left) -->
+            <div class="timeline-item left-timeline slide-from-left">
+                <div class="timeline-content">
+                    <span class="timeline-badge badge-game">Game Dev</span>
+                    <span class="timeline-year">2026</span>
+                    <h3 class="timeline-title">Words Wonderland</h3>
+                    <p class="timeline-impact">Implemented real-time input checking with dynamic word display.</p>
+                    <div class="timeline-skills">Skills Used: <span>Unity • Input System • UI Animations</span></div>
+                </div>
+                <div class="timeline-dot glow-dot"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Features Section -->
+    <section class="contact-section" id="contact">
+        <div class="container fade-up">
+            <div class="contact-grid">
+
+                <!-- Left: Why Work With Me (Feature Grid) -->
+                <div class="contact-left">
+                    <div class="feature-header text-center">
+                        <h2 class="chunky-heading">WHY WORK <span class="text-orange">WITH ME</span></h2>
+                    </div>
+
+                    <div class="feature-grid">
+                        <!-- Card 01 -->
+                        <div class="feature-card fade-up delay-1">
+                            <div class="feature-card-top">
+                                <span class="feature-number">01</span>
+                                <i class="fa-solid fa-bullseye feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">On-Time & Goal-Oriented Execution</h3>
+                            <p class="feature-desc">Focused on delivering results within agreed timelines using
+                                structured planning and milestone tracking.</p>
+                        </div>
+
+                        <!-- Card 02 -->
+                        <div class="feature-card fade-up delay-2">
+                            <div class="feature-card-top">
+                                <span class="feature-number">02</span>
+                                <i class="fa-solid fa-users feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Transparent Collaboration</h3>
+                            <p class="feature-desc">Consistent updates, clear documentation, and proactive communication
+                                throughout the project lifecycle.</p>
+                        </div>
+
+                        <!-- Card 03 -->
+                        <div class="feature-card fade-up delay-3">
+                            <div class="feature-card-top">
+                                <span class="feature-number">03</span>
+                                <i class="fa-solid fa-code feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Clean & Future-Ready Code</h3>
+                            <p class="feature-desc">Scalable architecture designed for easy maintenance, optimization,
+                                and long-term growth.</p>
+                        </div>
+
+                        <!-- Card 04 -->
+                        <div class="feature-card fade-up delay-4">
+                            <div class="feature-card-top">
+                                <span class="feature-number">04</span>
+                                <i class="fa-solid fa-shield-halved feature-icon"></i>
+                            </div>
+                            <h3 class="feature-title">Post-Delivery Reliability</h3>
+                            <p class="feature-desc">Continued support and refinements to ensure performance and
+                                stability beyond launch.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Contact Info -->
+                <div class="contact-right">
+                    <h2 class="contact-heading">Get In Touch</h2>
+                    <div class="contact-links">
+                        <a href="#" class="contact-row"
+                            onclick="event.preventDefault(); this.href='mailto:praveenleov2.0@gmail.com'; this.querySelector('span').textContent='praveenleov2.0@gmail.com'; this.removeAttribute('onclick');">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <span>Click to reveal email address</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/praveen2003/" target="_blank" class="contact-row">
+                            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <span>linkedin.com/in/praveen2003/</span>
+                        </a>
+                        <a href="https://github.com/Praveenleo08" target="_blank" class="contact-row">
+                            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                            <span>github.com/Praveenleo08</span>
+                        </a>
+                        <a href="https://discordapp.com/users/" target="_blank" class="contact-row">
+                            <div class="contact-icon"><i class="fa-brands fa-discord"></i></div>
+                            <span>Praveen.leo</span>
+                        </a>
+                    </div>
+
+                    <a href="mailto:praveenleov2.0@gmail.com" class="btn btn-hire ripple">Hire Me</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="minimal-footer">
+        <div class="container">
+            <div class="footer-bottom-grid">
+                <div class="footer-copyright">
+                    &copy; 2026 Praveen Leo. All Rights Reserved.
+                </div>
+                <div class="footer-social-mini">
+                    <a href="https://www.linkedin.com/in/praveen2003/" target="_blank"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Praveenleo08" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:praveenleov2.0@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top ripple" title="Go to top"><i
+            class="fa-solid fa-chevron-up"></i></button>
+
+    <!-- Toast Notification -->
+    <div id="custom-toast" class="custom-toast">
+        <div class="toast-content">
+            <i class="fa-solid fa-clock"></i>
+            <span>Link will be updated soon</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function showToast(e) {
+            e.preventDefault();
+            const toast = document.getElementById('custom-toast');
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>
